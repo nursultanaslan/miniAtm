@@ -13,14 +13,14 @@ public class Main {
         Scanner sc = new Scanner(System.in);
 
         while (loginCounter > 0){
-            System.out.println("Kullanıcı adınızı giriniz: ");
+            System.out.println("Kullanıcı adınızı giriniz:");
             String inputUsername = sc.nextLine();
 
-            System.out.println("Şifrenizi giriniz: ");
+            System.out.println("Şifrenizi giriniz:");
             String inputPassword = sc.nextLine();
 
             if(username.equals(inputUsername) && password.equals(inputPassword)){
-                System.out.println("Giriş Başarılı. Yönlendiriliyorsunuz..");
+                System.out.println("Giriş Başarılı. Yönlendiriliyorsunuz...");
                 showMenu();
                 return;
             }else {
@@ -61,16 +61,16 @@ public class Main {
                     System.out.println("Mevcut Bakiyeniz: " + tr.getCurrentBalance());
                     break;
                 case 4:
-                    System.out.println("Fatura Ödeme Ekranındasınız: ");
-                    System.out.println("Ödeme yapmak istediğiniz kategoriyi seçin:");
-                    System.out.println("1-Elektrik 2-Su 3-İnternet");
+                    System.out.println("Fatura Ödeme Ekranındasınız: \n" +
+                            "Ödeme yapmak istediğiniz kategoriyi seçin:\n"+
+                                    "1-Elektrik 2-Su 3-İnternet");
                     int billType = sc.nextInt();
-                    System.out.println("Yatırmak istediğiniz tutarı giriniz: ");
+                    System.out.println("Yatırmak istediğiniz tutarı giriniz:");
                     double billAmount = sc.nextDouble();
                     tr.payBill(billType, billAmount);
                     break;
                 case 5:
-                    System.out.println("İşlem Özetiniz: ");
+                    System.out.println("İşlem Özetiniz:");
                     tr.printSummary();
                     return;
                 default:
